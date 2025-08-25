@@ -1,0 +1,6 @@
+{
+  "engine_path": "C:/.../stockfish-windows-x86-64-avx2.exe",
+  "host": "127.0.0.1",
+  "port": 9480,
+  "logging": false
+}
